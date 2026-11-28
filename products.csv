@@ -1,0 +1,111 @@
+﻿Product ID,Product Name,Category,Description,Unit,Unit Price (INR),Reorder Level,Opening Stock,Preferred Supplier ID
+P0001,Laptop 14in Core i5 16GB,IT Hardware,"Business laptop, 512GB SSD",Nos,52000,6,0,S001
+P0002,Desktop PC Core i5,IT Hardware,Tower desktop with keyboard and mouse,Nos,38500,5,0,S001
+P0003,LED Monitor 24in,IT Hardware,Full HD IPS monitor,Nos,9200,10,29,S001
+P0004,Wireless Mouse,IT Hardware,2.4GHz optical mouse,Nos,450,40,0,S001
+P0005,Mechanical Keyboard,IT Hardware,USB wired keyboard,Nos,1250,25,64,S001
+P0006,External HDD 2TB,IT Hardware,USB 3.0 portable drive,Nos,5400,12,34,S001
+P0007,USB Flash Drive 64GB,IT Hardware,USB 3.0 pen drive,Nos,520,50,43,S001
+P0008,Laser Printer Mono,IT Hardware,A4 duplex monochrome printer,Nos,14800,4,8,S002
+P0009,Toner Cartridge Black,IT Hardware,Compatible laser toner,Nos,3100,20,0,S002
+P0010,Webcam HD 1080p,IT Hardware,USB conference webcam,Nos,2200,15,0,S002
+P0011,UPS 1KVA,IT Hardware,Line interactive UPS,Nos,6800,8,0,S002
+P0012,Cat6 Cable 305m Box,Networking,UTP network cable,Box,6900,8,0,S003
+P0013,24-Port Gigabit Switch,Networking,Managed network switch,Nos,11500,5,0,S003
+P0014,Wi-Fi 6 Access Point,Networking,Ceiling mount dual band,Nos,8700,8,13,S003
+P0015,RJ45 Connector Pack 100,Networking,Cat6 modular plugs,Pack,420,30,0,S003
+P0016,Patch Cord 2m,Networking,Cat6 patch cable,Nos,130,100,254,S003
+P0017,Network Rack 9U,Networking,Wall mount rack,Nos,7600,4,11,S003
+P0018,Fibre Patch Cord LC-LC,Networking,Duplex single-mode,Nos,340,40,0,S003
+P0019,Crimping Tool RJ45,Networking,Network crimper,Nos,780,10,6,S004
+P0020,Cable Tester,Networking,LAN cable tester,Nos,950,8,0,S004
+P0021,Firewall Appliance SMB,Networking,UTM firewall 8-port,Nos,32500,3,0,S004
+P0022,Cable Tie 200mm Pack,Networking,UV resistant ties,Pack,95,120,209,S004
+P0023,A4 Copier Paper 75GSM,Office Stationery,500-sheet ream,Ream,235,300,477,S005
+P0024,Ball Pen Blue Box 50,Office Stationery,0.7mm ball pens,Box,260,60,163,S005
+P0025,Spiral Notebook A5,Office Stationery,200 pages ruled,Nos,48,200,545,S005
+P0026,Stapler No.10,Office Stationery,Heavy duty stapler,Nos,85,50,155,S005
+P0027,Staple Pins No.10 Box,Office Stationery,Box of 1000,Box,12,200,256,S005
+P0028,File Folder A4,Office Stationery,Laminated card folder,Nos,22,300,560,S005
+P0029,Highlighter Set 4,Office Stationery,Assorted colours,Set,110,80,207,S005
+P0030,Whiteboard Marker Box 10,Office Stationery,Dry erase markers,Box,290,40,15,S006
+P0031,Sticky Notes 3x3 Pack,Office Stationery,100 sheet pads,Pack,65,150,84,S006
+P0032,Paper Clip Box 100,Office Stationery,Metal clips,Box,18,200,302,S006
+P0033,Desk Calculator 12 Digit,Office Stationery,Basic calculator,Nos,320,25,0,S006
+P0034,Ergonomic Office Chair,Furniture,Mesh back with lumbar support,Nos,7800,10,4,S007
+P0035,Office Desk 4ft,Furniture,Laminated workstation,Nos,6400,8,17,S007
+P0036,Filing Cabinet 4 Drawer,Furniture,Steel cabinet,Nos,9800,5,12,S007
+P0037,Visitor Chair,Furniture,Cushioned fixed chair,Nos,2400,15,0,S007
+P0038,Conference Table 8 Seater,Furniture,Laminate top,Nos,24500,2,0,S007
+P0039,Bookshelf 5 Tier,Furniture,Steel open shelf,Nos,4200,6,0,S007
+P0040,Whiteboard 4x3ft,Furniture,Magnetic board with frame,Nos,2100,8,0,S007
+P0041,Footrest Adjustable,Furniture,Under-desk footrest,Nos,780,20,43,S008
+P0042,Storage Locker 6 Door,Furniture,Steel personal locker,Nos,11200,3,7,S008
+P0043,Reception Sofa 3 Seater,Furniture,Fabric sofa,Nos,14500,2,0,S008
+P0044,Pedestal Drawer Unit,Furniture,3-drawer mobile pedestal,Nos,3900,8,2,S008
+P0045,Safety Helmet Yellow,Safety & PPE,ISI marked hard hat,Nos,260,60,0,S009
+P0046,Safety Shoes Steel Toe,Safety & PPE,Size assorted,Pair,1450,40,0,S009
+P0047,Nitrile Gloves Box 100,Safety & PPE,Powder-free,Box,520,60,0,S009
+P0048,Safety Goggles Clear,Safety & PPE,Anti-fog eyewear,Nos,140,80,0,S009
+P0049,Ear Plugs Pack 50,Safety & PPE,Foam ear plugs,Pack,230,50,17,S009
+P0050,High-Vis Jacket,Safety & PPE,Reflective jacket,Nos,380,50,0,S009
+P0051,N95 Mask Box 20,Safety & PPE,Respirator masks,Box,780,40,23,S009
+P0052,Fire Extinguisher 4kg ABC,Safety & PPE,Dry powder extinguisher,Nos,2250,12,12,S010
+P0053,First Aid Kit Large,Safety & PPE,Workplace kit,Nos,1650,15,41,S010
+P0054,Safety Harness Full Body,Safety & PPE,Fall arrest harness,Nos,3200,10,19,S010
+P0055,Hand Sanitizer 5L,Safety & PPE,Alcohol based,Can,860,25,0,S010
+P0056,LED Bulb 9W Pack 10,Electrical,B22 cool white,Pack,620,40,130,S011
+P0057,LED Panel 2x2 36W,Electrical,Ceiling panel,Nos,1150,25,16,S011
+P0058,MCB 32A Single Pole,Electrical,Circuit breaker,Nos,285,40,0,S011
+P0059,Extension Board 6 Socket,Electrical,With surge protector,Nos,640,40,0,S011
+P0060,Copper Wire 2.5sqmm 90m,Electrical,FR PVC cable coil,Coil,2850,20,0,S011
+P0061,Switch Socket Combo,Electrical,Modular 6A,Nos,190,100,109,S011
+P0062,Digital Multimeter,Electrical,Auto-range meter,Nos,1850,8,0,S011
+P0063,Insulation Tape Pack 10,Electrical,PVC electrical tape,Pack,180,60,0,S012
+P0064,Ceiling Fan 1200mm,Electrical,Energy saving fan,Nos,2650,12,3,S012
+P0065,Distribution Box 8 Way,Electrical,Metal DB,Nos,1950,10,0,S012
+P0066,Cable Gland PG21 Pack,Electrical,Brass cable glands,Pack,410,30,0,S012
+P0067,Cordless Drill 12V,Tools & Hardware,Drill machine with 2 batteries,Nos,4800,6,0,S013
+P0068,Hammer 500g,Tools & Hardware,Claw hammer,Nos,320,20,15,S013
+P0069,Screwdriver Set 32pc,Tools & Hardware,Precision set,Set,690,20,48,S013
+P0070,Adjustable Spanner 12in,Tools & Hardware,Chrome vanadium,Nos,540,20,0,S013
+P0071,Measuring Tape 5m,Tools & Hardware,Steel tape,Nos,160,50,150,S013
+P0072,Hand Saw 18in,Tools & Hardware,Wood cutting saw,Nos,380,12,8,S013
+P0073,Bolt Nut Assorted Kit,Tools & Hardware,Zinc plated kit,Kit,850,15,7,S013
+P0074,Tool Box 19in,Tools & Hardware,Plastic tool box,Nos,720,12,0,S014
+P0075,Bench Vice 4in,Tools & Hardware,Cast iron vice,Nos,2150,5,14,S014
+P0076,Angle Grinder 4in,Tools & Hardware,850W grinder,Nos,3400,5,2,S014
+P0077,Spirit Level 24in,Tools & Hardware,Aluminium level,Nos,430,12,0,S014
+P0078,Corrugated Box 12x12x12,Packaging Materials,3-ply carton,Nos,32,500,1259,S015
+P0079,BOPP Tape 48mm,Packaging Materials,Brown tape roll,Roll,48,400,0,S015
+P0080,Bubble Wrap Roll 50m,Packaging Materials,Air bubble film,Roll,720,40,0,S015
+P0081,Stretch Film 18in,Packaging Materials,Pallet wrap,Roll,430,50,0,S015
+P0082,Packing Strap Roll,Packaging Materials,PP strapping,Roll,640,30,60,S015
+P0083,Poly Bag 12x16 Pack 100,Packaging Materials,LDPE bags,Pack,150,100,182,S015
+P0084,Foam Sheet 5mm,Packaging Materials,EPE foam roll,Roll,980,20,0,S015
+P0085,Courier Pouch Pack 100,Packaging Materials,Tamper proof,Pack,290,80,0,S016
+P0086,Label Sticker Roll,Packaging Materials,Thermal labels,Roll,330,60,123,S016
+P0087,Pallet Wooden 1200x1000,Packaging Materials,Export grade,Nos,780,40,5,S016
+P0088,Kraft Paper Roll 50m,Packaging Materials,Brown wrapping,Roll,260,30,0,S016
+P0089,Floor Cleaner 5L,Housekeeping,Disinfectant liquid,Can,420,40,85,S017
+P0090,Toilet Cleaner 1L,Housekeeping,Acid based,Bottle,95,100,210,S017
+P0091,Broom Soft,Housekeeping,Indoor broom,Nos,110,60,0,S017
+P0092,Mop with Bucket,Housekeeping,Spin mop set,Set,1450,10,24,S017
+P0093,Garbage Bags Pack 30,Housekeeping,Large black bags,Pack,190,120,0,S017
+P0094,Microfibre Cloth Pack 5,Housekeeping,Cleaning cloths,Pack,260,60,0,S017
+P0095,Hand Wash Refill 5L,Housekeeping,Liquid soap,Can,470,40,0,S017
+P0096,Tissue Paper Box 100,Housekeeping,2-ply facial tissue,Box,38,300,382,S018
+P0097,Glass Cleaner 500ml,Housekeeping,Spray bottle,Bottle,120,60,59,S018
+P0098,Dustbin 30L Pedal,Housekeeping,Plastic pedal bin,Nos,780,15,0,S018
+P0099,Air Freshener Refill,Housekeeping,Automatic dispenser refill,Nos,320,50,148,S018
+P0100,Tea Bags Box 100,Pantry & Canteen,Assam tea bags,Box,190,60,70,S019
+P0101,Instant Coffee 200g,Pantry & Canteen,Jar,Jar,520,40,0,S019
+P0102,Sugar 5kg,Pantry & Canteen,Refined sugar,Bag,235,30,72,S019
+P0103,Paper Cups 150ml Pack 50,Pantry & Canteen,Disposable cups,Pack,65,200,0,S019
+P0104,Mineral Water 20L Jar,Pantry & Canteen,Packaged drinking water,Jar,90,100,92,S019
+P0105,Biscuits Carton 24,Pantry & Canteen,Assorted biscuits,Carton,480,30,81,S019
+P0106,Electric Kettle 1.5L,Pantry & Canteen,Stainless steel kettle,Nos,950,10,16,S019
+P0107,Microwave Oven 20L,Pantry & Canteen,Solo microwave,Nos,5800,3,5,S020
+P0108,Steel Tumbler Set 6,Pantry & Canteen,Canteen tumblers,Set,420,20,0,S020
+P0109,Water Dispenser Hot-Cold,Pantry & Canteen,Floor standing,Nos,9400,3,0,S020
+P0110,Refrigerator 190L,Pantry & Canteen,Single door fridge,Nos,14800,2,0,S020

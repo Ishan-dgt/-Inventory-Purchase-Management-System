@@ -1,0 +1,21 @@
+﻿Supplier ID,Company Name,Contact Person,Phone,Email,City,State,Payment Terms,Lead Time (Days),Status
+S001,Eastern Tech Distributors Pvt Ltd,Amit Banerjee,+91 9227904006,amit@eastern.example.in,Kolkata,West Bengal,Net 30,5,Active
+S002,Bharat Compu Solutions,Priya Nair,+91 9443043868,priya@bharat.example.in,Bengaluru,Karnataka,Net 45,7,Active
+S003,NetLink Infra Traders,Rohit Menon,+91 9639572182,rohit@netlink.example.in,Hyderabad,Telangana,Net 30,6,Active
+S004,CableWorld India,Sunita Rao,+91 9649565454,sunita@cableworld.example.in,Chennai,Tamil Nadu,Net 15,5,Active
+S005,Paperline Stationers,Debashish Ghosh,+91 9794923749,debashish@paperline.example.in,Kolkata,West Bengal,Net 30,3,Active
+S006,Office Mart Supplies,Kavita Sharma,+91 9210205473,kavita@office.example.in,New Delhi,Delhi,Net 15,4,Active
+S007,Woodcraft Furnishings,Manoj Kulkarni,+91 9339749960,manoj@woodcraft.example.in,Pune,Maharashtra,Net 60,12,Active
+S008,Ergo Seating Co,Neha Kapoor,+91 9745351751,neha@ergo.example.in,Gurugram,Haryana,Net 45,10,Active
+S009,SafeGuard Industrial,Imran Sheikh,+91 9767313473,imran@safeguard.example.in,Mumbai,Maharashtra,Net 30,5,Active
+S010,ProShield Safety Pvt Ltd,Anjali Verma,+91 9697600698,anjali@proshield.example.in,Ahmedabad,Gujarat,Advance,4,Active
+S011,Voltage Electricals,Subrata Dutta,+91 9551631864,subrata@voltage.example.in,Howrah,West Bengal,Net 30,4,Active
+S012,Bright Power Systems,Ramesh Iyer,+91 9941140765,ramesh@bright.example.in,Coimbatore,Tamil Nadu,Net 45,7,Active
+S013,ToolMaster Hardware,Harpreet Singh,+91 9714791075,harpreet@toolmaster.example.in,Ludhiana,Punjab,Net 30,6,Active
+S014,Industrial Fasteners Hub,Vikas Joshi,+91 9688208069,vikas@industrial.example.in,Jaipur,Rajasthan,COD,5,Active
+S015,PackRight Solutions,Meera Pillai,+91 9884410270,meera@packright.example.in,Kochi,Kerala,Net 15,4,Active
+S016,Corrugated Concepts,Sanjay Bose,+91 9933838458,sanjay@corrugated.example.in,Kolkata,West Bengal,Net 30,3,Active
+S017,CleanSweep Supplies,Farah Khan,+91 9924757551,farah@cleansweep.example.in,Lucknow,Uttar Pradesh,Net 15,4,Active
+S018,Hygiene Plus Traders,Tapan Saha,+91 9627104586,tapan@hygiene.example.in,Siliguri,West Bengal,COD,5,Active
+S019,Fresh Pantry Wholesale,Lakshmi Reddy,+91 9906407983,lakshmi@fresh.example.in,Vijayawada,Andhra Pradesh,Net 30,3,Active
+S020,Canteen Needs Co,Arjun Malhotra,+91 9930080574,arjun@canteen.example.in,Indore,Madhya Pradesh,Advance,4,Active
